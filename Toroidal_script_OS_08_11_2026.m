@@ -20,7 +20,7 @@ clc
 % ---------- Rocket and flight (CHANGE FOR EACH NEW ROCKET / FLIGHT) ----------
 m               = 1.5;    % <<< EDIT  mass under parachute, dry mass (kg)
 site_alt_asl    = 100;    % <<< EDIT  launch/landing site altitude (m ASL)
-apogee_agl      = 432;   % <<< EDIT  expected apogee = reefed deployment altitude (m AGL)
+apogee_agl      = 400;   % <<< EDIT  expected apogee = reefed deployment altitude (m AGL)
 open_deploy_agl = 200;    % <<< EDIT  reefing cut / fully open deployment altitude (m AGL)
 vx_init         = 50.5;   % <<< EDIT  horizontal velocity at apogee (m/s)
 

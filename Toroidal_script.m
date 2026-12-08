@@ -17,9 +17,9 @@ clc
 %  =====================================================================
 
 % ---------- Rocket and flight (CHANGE FOR EACH NEW ROCKET / FLIGHT) ----------
-m               = 23;    % <<< EDIT  mass under parachute, dry mass (kg)
+m               = 31.7;    % <<< EDIT  mass under parachute, dry mass (kg)
 site_alt_asl    = 368;    % <<< EDIT  launch/landing site altitude (m ASL)
-apogee_agl      = 6681;   % <<< EDIT  expected apogee = reefed deployment altitude (m AGL)
+apogee_agl      = 6700;   % <<< EDIT  expected apogee = reefed deployment altitude (m AGL)
 open_deploy_agl = 450;    % <<< EDIT  reefing cut / fully open deployment altitude (m AGL)
 vx_init         = 50.5;   % <<< EDIT  horizontal velocity at apogee (m/s)
 
@@ -27,7 +27,7 @@ vx_init         = 50.5;   % <<< EDIT  horizontal velocity at apogee (m/s)
 v_target_reefed = 30;     % <<< EDIT  reefed descent speed target (m/s)
 v_target_open   = 7.5;      % <<< EDIT  fully open descent speed target (m/s, at landing)
 Cd_reefed       = 1.4;    % <<< EDIT  PLACEHOLDER (not sourced): replace with measured value
-Cd_open         = 2.2;    % <<< EDIT  Fruity Chutes specs for a comparable parachute + other research
+Cd_open         = 2.0;    % <<< EDIT  Fruity Chutes specs for a comparable parachute + other research
 reef_speed_ref_agl = open_deploy_agl;   % <<< EDIT (optional) altitude where v_target_reefed applies
                                         %     = open_deploy_agl (speed at reefing cut) or apogee_agl
 
